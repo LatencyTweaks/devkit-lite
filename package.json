@@ -1,0 +1,9 @@
+{
+  "name": "devkit-lite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dependency-free, browser-based developer toolkit",
+  "license": "MIT",
+  "scripts": {"test": "node --test", "check": "node --check src/tools.js && node --check src/app.js"},
+  "engines": {"node": ">=20"}
+}
